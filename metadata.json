@@ -1,0 +1,6 @@
+{
+  "name": "INBA AI",
+  "description": "INBA AI is a friendly Tamil speaking assistant who acts like a helpful friend.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
